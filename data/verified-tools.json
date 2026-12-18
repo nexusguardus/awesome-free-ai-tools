@@ -1366,5 +1366,14 @@
     "noCreditCard": true,
     "limits": "Unlimited",
     "notes": "Drop-in OpenAI replacement."
+  },
+  {
+    "name": "Health Vietnam",
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "category": "ai-search",
+    "freeTier": "Zero-auth Remote MCP (11 tools) + 5 SKILL.md skills + 16 WHO-APAC calculators",
+    "noCreditCard": true,
+    "limits": "Unlimited public read-only access",
+    "notes": "CC-BY-4.0 clinical, lab & nutrition knowledge base for AI agents (https://healthvietnam.com/mcp)."
   }
 ]
