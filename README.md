@@ -152,6 +152,7 @@
 | **[Claude](https://claude.ai)** | Web search in chat | ✅ | Tight daily limits | Excellent summaries. |
 | **[Le Chat (Mistral)](https://chat.mistral.ai)** | Web search enabled | ✅ | ~20-60 msg/day | Fast and accurate. |
 | **[Exa AI](https://exa.ai)** | AI content discovery | ✅ | Basic free | Links + semantic search. |
+| **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** | Zero-auth Remote MCP (11 tools) + 5 agent skills + 16 WHO-APAC calculators | ✅ | Unlimited read-only | Clinical, lab & nutrition reference for AI agents. |
 
 ## ⚡ AI Productivity
 
