@@ -187,6 +187,7 @@
 | **[LM Studio](https://lmstudio.ai)** | Free desktop app | ✅ | Unlimited local | GUI for models. Has local API. |
 | **[GPT4All](https://www.nomic.ai/gpt4all)** | Free desktop app | ✅ | Unlimited local | No GPU needed. Privacy-first. |
 | **[LocalAI](https://localai.io)** | Free, self-hosted | ✅ | Unlimited | Drop-in OpenAI replacement. |
+| **[AI Panel](https://github.com/ai-dashboad/ai-panel)** | Free, open source, self-hosted | ✅ | Unlimited self-hosted | MIT-licensed Go and React AI API gateway with OpenAI and Anthropic compatibility. |
 | **[llama.cpp](https://github.com/ggml-org/llama.cpp)** | Free, open source | ✅ | Unlimited | C/C++ inference. Foundation for many tools. |
 | **[Text Gen WebUI (oobabooga)](https://github.com/oobabooga/textgen)** | Free desktop app | ✅ | Unlimited | OpenAI-compatible API. |
 | **[Open WebUI](https://openwebui.com)** | Free, self-hosted | ✅ | Unlimited | Web UI for Ollama. |

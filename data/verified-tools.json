@@ -1188,6 +1188,15 @@
     "notes": "Drop-in OpenAI replacement."
   },
   {
+    "name": "AI Panel",
+    "url": "https://github.com/ai-dashboad/ai-panel",
+    "category": "ai-local",
+    "freeTier": "Free, open source, self-hosted",
+    "noCreditCard": true,
+    "limits": "Unlimited self-hosted",
+    "notes": "MIT-licensed Go and React AI API gateway with OpenAI and Anthropic compatibility."
+  },
+  {
     "name": "llama.cpp",
     "url": "https://github.com/ggml-org/llama.cpp",
     "category": "ai-local",
