@@ -114,6 +114,7 @@
 | **[Pieces OS](https://pieces.app)** | Local-first, snippet mgmt, copilot | ✅ | Unlimited locally | Open source. |
 | **[PearAI](https://trypear.ai/pricing)** | Unlimited AI autocomplete | ✅ | Limited advanced | Open source VS Code fork. |
 | **[Bolt.new](https://bolt.new)** | Limited monthly tokens | ⚠️ | Token-based | AI web app gen. Open source. |
+| **[Seele AI](https://www.seeles.ai/)** | 360 starter Koins and free web publishing | ✅ | One-time starter balance | Generate a game and share a playable link. |
 | **[Tabnine](https://www.tabnine.com/pricing)** | Dev Preview — limited completions | ✅ | Limited monthly | Has API. |
 
 ## 🤖 AI Agents

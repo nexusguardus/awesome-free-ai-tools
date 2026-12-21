@@ -1366,5 +1366,14 @@
     "noCreditCard": true,
     "limits": "Unlimited",
     "notes": "Drop-in OpenAI replacement."
+  },
+  {
+    "name": "Seele AI",
+    "url": "https://www.seeles.ai/",
+    "category": "ai-code",
+    "freeTier": "360 starter Koins and free web publishing",
+    "noCreditCard": true,
+    "limits": "One-time starter balance",
+    "notes": "Generate a game and share a playable link."
   }
 ]
