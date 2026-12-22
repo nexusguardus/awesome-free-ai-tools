@@ -76,6 +76,7 @@
 | **[Google Veo 3.1](https://vids.new)** | 10 generations/month | ✅ | 10/mo, watermarked | Google's best model, May 2026. |
 | **[Stable Video Diffusion](https://huggingface.co/spaces/multimodalart/stable-video-diffusion)** | Free via HF Spaces | ✅ | ~4s clips, queue | Open source. Image-to-video. |
 | **[HeyGen](https://heygen.com)** | 1 free credit (1 min) | ✅ | 1 video total | AI avatars. Very limited free. |
+| **[SpokesX Free Video Tools](https://www.spokesx.com/tools)** | 18 browser video tools, no signup | ✅ | Unlimited browser tools (AI avatar renders paid) | Client-side SRT/VTT converter, script timer, LUFS loudness, safe-zone & Video SEO tools. |
 
 ## 🎵 AI Music
 

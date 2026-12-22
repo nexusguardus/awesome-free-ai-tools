@@ -468,6 +468,15 @@
     "notes": "AI avatars. Very limited free."
   },
   {
+    "name": "SpokesX Free Video Tools",
+    "url": "https://www.spokesx.com/tools",
+    "category": "ai-video",
+    "freeTier": "18 browser video tools, no signup",
+    "noCreditCard": true,
+    "limits": "Unlimited browser tools (AI avatar renders paid)",
+    "notes": "Client-side SRT/VTT converter, script timer, LUFS loudness, safe-zone & Video SEO tools."
+  },
+  {
     "name": "Suno",
     "url": "https://suno.com",
     "category": "ai-music",
