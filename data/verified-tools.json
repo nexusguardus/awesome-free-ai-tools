@@ -1366,5 +1366,14 @@
     "noCreditCard": true,
     "limits": "Unlimited",
     "notes": "Drop-in OpenAI replacement."
+  },
+  {
+    "name": "Shuka Planet (数卡星球)",
+    "url": "https://shukaplanet.com/en/",
+    "category": "ai-search",
+    "freeTier": "AI subscription price reports, public JSON API, llms.txt",
+    "noCreditCard": true,
+    "limits": "Free, no account; third-party prices change often",
+    "notes": "Chinese-first price comparison for AI subscriptions; operator also sells its own Plus top-up (labelled on site)."
   }
 ]
