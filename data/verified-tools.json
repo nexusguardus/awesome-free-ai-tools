@@ -198,6 +198,15 @@
     "notes": "Simple multi-model chat."
   },
   {
+    "name": "Seb AI",
+    "url": "https://sebaioffical.lovable.app",
+    "category": "ai-chat",
+    "freeTier": "Free AI chat, no sign-up; S1 Mini/S1/S1 Pro/S2/Coder/S3 free, S4/S4.1 premium, SebImage V1 free/V1.2 premium",
+    "noCreditCard": true,
+    "limits": "Unlimited free-model messages, 12 premium/day",
+    "notes": "Tools and reasoning supported; API at https://sebaioffical.lovable.app/api/sebaiapi; all models trained by Seb AI Inc. Pushing the AI frontier."
+  },
+  {
     "name": "Leonardo.ai",
     "url": "https://leonardo.ai",
     "category": "ai-image",

@@ -35,6 +35,7 @@
 | **[Chatbox AI](https://chatboxai.app)** | Desktop/mobile client, BYOK | ✅ | Unlimited local | Open source. Use own keys. |
 | **[ThinkAny](https://thinkany.ai)** | AI search + chat, multilingual | ✅ | Moderate limits | Good for quick answers. |
 | **[Shiori](https://shiori.ai)** | 8+ models, 50 msg/month | ✅ | 50/month | Simple multi-model chat. |
+| **[Seb AI](https://sebaioffical.lovable.app)** | Free AI chat, no sign-up; S1 Mini/S1/S1 Pro/S2/Coder/S3 free, S4/S4.1 premium, SebImage V1 free/V1.2 premium | ✅ | Unlimited free-model messages, 12 premium/day | Tools and reasoning supported; API at sebaioffical.lovable.app/api/sebaiapi; all models trained by Seb AI Inc. Pushing the AI frontier. |
 
 ## 🎨 AI Image
 
