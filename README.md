@@ -152,6 +152,7 @@
 | **[Claude](https://claude.ai)** | Web search in chat | ✅ | Tight daily limits | Excellent summaries. |
 | **[Le Chat (Mistral)](https://chat.mistral.ai)** | Web search enabled | ✅ | ~20-60 msg/day | Fast and accurate. |
 | **[Exa AI](https://exa.ai)** | AI content discovery | ✅ | Basic free | Links + semantic search. |
+| **[Shuka Planet (数卡星球)](https://shukaplanet.com/en/)** | AI subscription price reports + public API | ✅ | Free, no account | Chinese-first comparison; operator also sells its own Plus top-up, labelled on site. |
 
 ## ⚡ AI Productivity
 
