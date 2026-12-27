@@ -1366,5 +1366,14 @@
     "noCreditCard": true,
     "limits": "Unlimited",
     "notes": "Drop-in OpenAI replacement."
+  },
+  {
+    "name": "Sofia",
+    "url": "https://www.sofia-post.com/en/pricing",
+    "category": "ai-agents",
+    "freeTier": "Draft and schedule social posts via WhatsApp",
+    "noCreditCard": true,
+    "limits": "4 posts per network per month",
+    "notes": "Review captions before publishing."
   }
 ]

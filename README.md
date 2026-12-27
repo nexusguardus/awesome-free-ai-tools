@@ -129,6 +129,7 @@
 | **[n8n](https://n8n.io)** | Open source self-hosted + cloud free | ✅ | 2k exec/mo on cloud | AI agent workflows. |
 | **[AgentGPT](https://github.com/reworkd/AgentGPT)** | Open source, self-hosted | ✅ | Depends on API key | Browser-based agents. |
 | **[MetaGPT](https://github.com/FoundationAgents/MetaGPT)** | Open source framework | ✅ | Unlimited | Simulates software company. |
+| **[Sofia](https://www.sofia-post.com/en/pricing)** | Draft and schedule social posts via WhatsApp | ✅ | 4 posts per network per month | Review captions before publishing. |
 | **[Taskade AI](https://www.taskade.com/pricing)** | 3k one-time AI credits | ⚠️ | One-time credits | Team productivity + agents. |
 | **[SuperAGI](https://github.com/TransformerOptimus/superagi)** | Open source, self-hosted | ✅ | Unlimited | Developer-first. |
 | **[Gemini API](https://ai.google.dev/gemini-api/docs/pricing)** | Free tier for agents | ✅ | 15 RPM, 1k RPD | Build on Google's models. |
